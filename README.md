@@ -1,7 +1,7 @@
 # Razorpay Merchant Risk Desk — Fraud Triage Service
 
 ## Overview
-The Fraud Triage Service is an automated risk decision system protecting payment settlements across UPI, Card, NetBanking, and Wallet rails.
+The Razorpay Merchant Risk Desk — Fraud Triage Service is an automated risk decision system protecting payment settlements across UPI, Card, NetBanking, and Wallet rails.
 It cleans and engineers real-time tabular transaction streams and trains a balanced Random Forest classifier with defensible operational thresholds.
 When high-risk transactions are flagged, the system uses TF-IDF cosine similarity to retrieve applicable merchant risk policies.
 It queries a structured language-model pipeline with three validation gates, retry mechanisms, and automated safety overrides to draft queue notes.
